@@ -45,9 +45,9 @@ In 1835 the British mathematician James Inman popularised in his navigation tabl
 | [1.B](task_01_b/) | Haversine distance in plain SQL | ✅ |
 | [2](task_02/) | Tests of both functions | ✅ |
 | [3](task_03/) | Performance of the PL/pgSQL vs SQL function | ✅ |
-| [4](task_04/) | Converting DD to DMS | ⏳ |
-| [5](task_05/) | Converting DMS to DD | ⏳ |
-| [6](task_06/) | The two most distant locations | ⏳ |
+| [4](task_04/) | Converting DD to DMS | ✅ |
+| [5](task_05/) | Converting DMS to DD | ✅ |
+| [6](task_06/) | The two most distant locations | ✅ |
 
 ## Files
 

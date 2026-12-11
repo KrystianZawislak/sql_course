@@ -24,9 +24,9 @@ Literature and references: Wikipedia – *Dijkstra's algorithm*; Wikipedia – *
 | #   | Title | Status |
 | --- | ----- | ------ |
 | [1](task_01/) | Airports within a radius of a city | ✅ |
-| [2.A](task_02_a/) | Shortest route (Dijkstra) in PL/pgSQL | ⏳ |
-| [2.B](task_02_b/) | Shortest route in plain SQL (search of all routes) | ⏳ |
-| [3](task_03/) | Tests of the functions | ⏳ |
+| [2.A](task_02_a/) | Shortest route (Dijkstra) in PL/pgSQL | ✅ |
+| [2.B](task_02_b/) | Shortest route in plain SQL (search of all routes) | ✅ |
+| [3](task_03/) | Tests of the functions | ✅ |
 
 ## Files
 
