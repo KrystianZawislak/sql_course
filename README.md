@@ -66,3 +66,4 @@ with a shared `README.md` and `setup.sql`, and one numbered subfolder per task.
 | 05 | [Aggregates & Grouping](05_aggregates/) |
 | 06 | [Subqueries](06_subqueries/) |
 | 07 | [Data Definition (DDL)](07_ddl/) |
+| 08 | [Extension Languages (PL/pgSQL)](08_extension_languages/) |
